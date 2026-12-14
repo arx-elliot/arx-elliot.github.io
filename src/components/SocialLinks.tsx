@@ -17,7 +17,7 @@ export const SocialLinks: React.FC = () => {
   const socials: SocialItem[] = [
     {
       name: 'Facebook',
-      url: 'https://www.facebook.com/share/1HzKJ3fSnq/',
+      url: 'https://www.facebook.com/share/1KvHkRq48H/?mibextid=wwXIfr',
       handle: 'Arx Elliot',
       bgBrandColor: 'hover:bg-[#1877F2]/10',
       textBrandColor: 'text-[#1877F2]',
@@ -31,7 +31,7 @@ export const SocialLinks: React.FC = () => {
     },
     {
       name: 'Instagram',
-      url: 'https://www.instagram.com/arx_elliot?vrfl=a2w5czNjcTA1M3E4',
+      url: 'https://www.instagram.com/arxelliot?lqvp=ZXFzdWd4YXFycHU1&utm_source=qr',
       handle: '@arx_elliot',
       bgBrandColor: 'hover:bg-[#E1306C]/10',
       textBrandColor: 'text-[#E1306C]',
