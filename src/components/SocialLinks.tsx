@@ -17,7 +17,7 @@ export const SocialLinks: React.FC = () => {
   const socials: SocialItem[] = [
     {
       name: 'Facebook',
-      url: 'https://www.facebook.com/share/1KvHkRq48H/?mibextid=wwXIfr',
+      url: 'https://www.facebook.com/arx.elliot',
       handle: 'Arx Elliot',
       bgBrandColor: 'hover:bg-[#1877F2]/10',
       textBrandColor: 'text-[#1877F2]',
