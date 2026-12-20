@@ -31,7 +31,7 @@ export const SocialLinks: React.FC = () => {
     },
     {
       name: 'Instagram',
-      url: 'https://www.instagram.com/arxelliot',
+      url: 'https://www.instagram.com/arxelliot?bqrl=ZXFzdWd4YXFycHU1&utm_source=qr',
       handle: '@arx_elliot',
       bgBrandColor: 'hover:bg-[#E1306C]/10',
       textBrandColor: 'text-[#E1306C]',
